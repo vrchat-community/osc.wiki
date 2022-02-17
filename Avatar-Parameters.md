@@ -1,7 +1,7 @@
 # Overview
 This API lets you drive parameters on your Avatar, and send parameters out to another OSC application.
 
-The general idea is that incoming values at the address `/avatar/parameters/name` will set the value of a matching parameter's name. So `/avatar/parameters/VRCEmote` with an Integer value will set the default VRCEmote parameter if you have it, and your avatar will start waving, dancing, etc. Here's a very simple TouchOSC doc that does exactly that: [vrc-emote.tosc](https://github.com/vrchat/creators-osc-staging/raw/main/files/touch-osc/vrc-emote.tosc )
+The general idea is that incoming values at the address `/avatar/parameters/name` will set the value of a matching parameter's name. So `/avatar/parameters/VRCEmote` with an Integer value will set the default VRCEmote parameter if you have it, and your avatar will start waving, dancing, etc. Here's a very simple TouchOSC doc that does exactly that: [vrc-emote.tosc](https://github.com/vrchat-community/osc/raw/main/files/touch-osc/vrc-emote.tosc )
 
 # Config Files
 
@@ -44,7 +44,7 @@ If not found, a config is automatically generated and loaded, listening and send
 
 The avatar's name is included for readability, but only the id is used (and actually just the ID in the filename). Note that the input member is left blank for VelocityZ above, since it's input-only. Also, I've changed the output address and type for Face to show how a config change can help you directly control another application - in this case, changing the Face parameter will send values to Ableton Live through the address "/ableton/trackselect", and Ableton expects a Float so we ask VRChat to convert it on the fly.
 
-Full Config: [example-avatar-config.json](https://github.com/vrchat/creators-osc-staging/raw/main/files/avatar-parameters/configs/example-avatar-config.json)
+Full Config: [example-avatar-config.json](https://github.com/vrchat-community/osc/raw/main/files/avatar-parameters/configs/example-avatar-config.json)
 Here's a breakdown of each member of the array:
 
 - name: **string** which must match the name of an Avatar Parameter

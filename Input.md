@@ -9,7 +9,7 @@ There are two types of inputs:
 
 A good way to get started with experiments is to controls to TouchOSC to test them out and see how they work in the client. Some will only work in Desktop or VR modes, and others may not do much at all. You can report controls that don't work the way you'd expect, or request additional controls, in our [discussions area (COMING SOON)](#).
 
-This TouchOSC demo has a control for Vertical & Horizontal Movement, and a button for Jump: [vrc-input.tosc](https://github.com/vrchat/creators-osc-staging/raw/main/files/touch-osc/vrc-input.tosc)
+This TouchOSC demo has a control for Vertical & Horizontal Movement, and a button for Jump: [vrc-input.tosc](https://github.com/vrchat-community/osc/raw/main/files/touch-osc/vrc-input.tosc)
 
 # Supported Inputs
 <details>
