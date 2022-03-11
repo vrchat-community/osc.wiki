@@ -10,6 +10,11 @@ If you would like submit your own project for consideration, please post it to [
 
 # The List
 
+# Controllers
+* [bci-workshop](https://github.com/ChilloutCharles/bci-workshop): Control your avatar with your Brain. (Python)
+* [OSC_To_keypress_Console](https://github.com/Salvesti/OSC_To_keypress_Console/): Translates OSC to Keypresses and vice versa. (C#)
+* [VRChat Hotkeys OSC](https://gitlab.com/ameliend/vrchat-hotkeys-osc): Control Avatar Parameters through keyboard hotkeys. (Python)
+
 # Face Tracking
 * [OpenSeeFace](https://github.com/emilianavt/OpenSeeFace): Robust realtime face and facial landmark tracking on CPU with Unity integration (Python)
 * [VSeeFace](https://www.vseeface.icu/): Standalone program with Face and Hand tracking, adding some direct VRChat OSC controls. (App)
@@ -45,6 +50,7 @@ If you would like submit your own project for consideration, please post it to [
 * [OSCKeyboard](https://github.com/ShadowForests/OSCKeyboard): Send Windows keyboard input to Avatar keyboard (Python)
 
 # Twitch
+* [EZTwitchOSCBot](https://github.com/AcChosen/EZTwitchOSCBot): Simple & customizable Twitch bot with a GUI interface that takes chat commands and sends them to VRChat through OSC (NodeJS)
 * [TwitchVrcAvatarOSC](https://github.com/Killers0992/TwitchVrcAvatarOSC): Twitch bot to manipulate avatar (C#)
 
 # Utilities
