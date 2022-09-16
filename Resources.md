@@ -11,6 +11,7 @@ If you would like submit your own project for consideration, please post it to [
 # The List
 
 # Controllers
+* [BrainFlowsIntoVRChat](https://github.com/ChilloutCharles/BrainFlowsIntoVRChat): BrainFlow code that sends your brain's relaxation and focus metrics to vrchat avatar paramaters via OSC. (Python)
 * [bci-workshop](https://github.com/ChilloutCharles/bci-workshop): Control your avatar with your Brain. (Python)
 * [OSC_To_keypress_Console](https://github.com/Salvesti/OSC_To_keypress_Console/): Translates OSC to Keypresses and vice versa. (C#)
 * [VRChat Hotkeys OSC](https://gitlab.com/ameliend/vrchat-hotkeys-osc): Control Avatar Parameters through keyboard hotkeys. (Python)
@@ -49,11 +50,16 @@ If you would like submit your own project for consideration, please post it to [
 * [vrc-worldobject](https://github.com/seanedwards/vrc-worldobject): Create world space props that are network-synced for late joiners. (TouchOSC,C#)
 * [OSCKeyboard](https://github.com/ShadowForests/OSCKeyboard): Send Windows keyboard input to Avatar keyboard (Python)
 
+# Text
+* [vrc-osc-scripts](https://github.com/cyberkitsune/vrc-osc-scripts): Various OSC helper scripts that I made for VRChat (Python)
+
 # Twitch
+* [Spooder](https://github.com/GreySole/Spooder): Make your stream an open canvas with OSC driven events and browser plugins (NodeJS)
 * [EZTwitchOSCBot](https://github.com/AcChosen/EZTwitchOSCBot): Simple & customizable Twitch bot with a GUI interface that takes chat commands and sends them to VRChat through OSC (NodeJS)
 * [TwitchVrcAvatarOSC](https://github.com/Killers0992/TwitchVrcAvatarOSC): Twitch bot to manipulate avatar (C#)
 
 # Utilities
+* [VRCOSC](https://github.com/VolcanicArts/VRCOSC): Modular OSC application creator made for VRChat (C#)
 * [Protokol](https://hexler.net/protokol): App to monitor and log OSC (App)
 * [TouchOSC](https://hexler.net/touchosc): Scriptable OSC Interface Application (App)
 * [AV3Emulator](https://github.com/lyuma/Av3Emulator): Avatar Emulator with OSC Support (C#)
