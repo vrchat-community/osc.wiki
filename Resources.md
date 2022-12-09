@@ -25,6 +25,9 @@ If you would like submit your own project for consideration, please post it to [
 # Hand Tracking
 * [leapmotion-osc](https://github.com/adeleine1412/leapmotion-osc): Leap Motion > Finger Tracking (NodeJS)
 
+# Haptics
+* [bHaptics VRChat-OSC](https://github.com/bhaptics/VRChatOSC): Enables the use of bHaptics devices in VRChat. (App)
+
 # Heart Rate
 * [HRPresence](https://github.com/Naraenda/HRPresence): Windows GATT heartrate monitor tool that pushes BPM to OpenSoundControl (OSC) for VRChat and DiscordRPC. (C#)
 * [miband-heartrate-osc](https://github.com/mkc1370/miband-heartrate-osc): Enable and monitor heartrate with Mi Band device on Windows 10. (C#)
@@ -51,7 +54,7 @@ If you would like submit your own project for consideration, please post it to [
 * [OSCKeyboard](https://github.com/ShadowForests/OSCKeyboard): Send Windows keyboard input to Avatar keyboard (Python)
 
 # Text
-* [vrc-osc-scripts](https://github.com/cyberkitsune/vrc-osc-scripts): Various OSC helper scripts that I made for VRChat (Python)
+* [TTS-Voice-Wizard](https://github.com/VRCWizard/TTS-Voice-Wizard): Speech to Text to Speech app using Microsoft Azure. Sends text as OSC messages to VRChat to display on avatar. (STTTS) (Speech to TTS) (VRC STT System) (C#)
 
 # Twitch
 * [Spooder](https://github.com/GreySole/Spooder): Make your stream an open canvas with OSC driven events and browser plugins (NodeJS)
@@ -59,6 +62,7 @@ If you would like submit your own project for consideration, please post it to [
 * [TwitchVrcAvatarOSC](https://github.com/Killers0992/TwitchVrcAvatarOSC): Twitch bot to manipulate avatar (C#)
 
 # Utilities
+* [vrc-osc-scripts](https://github.com/cyberkitsune/vrc-osc-scripts): Various OSC helper scripts that I made for VRChat (Python)
 * [VRCOSC](https://github.com/VolcanicArts/VRCOSC): Modular OSC application creator made for VRChat (C#)
 * [Protokol](https://hexler.net/protokol): App to monitor and log OSC (App)
 * [TouchOSC](https://hexler.net/touchosc): Scriptable OSC Interface Application (App)
