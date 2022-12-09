@@ -3,8 +3,8 @@ The Chatbox provides an alternate way of communication that is as similar as pos
 
 ## Addresses
 
-`/chatbox/input` s T
+`/chatbox/input` s b
 This address can either send text to your Chatbox immediately, or fill in your Chatbox's input field and wait for you to confirm it. It takes a string and boolean as inputs. The string must be ASCII text, and is what will appear in the chatbox. A boolean of TRUE will send the text directly to your chatbox, and a boolean of FALSE will instead pop up the chatbox's entry UI, with the string already added.
 
-`/chatbox/typing` T
+`/chatbox/typing` b
 This address can toggle the typing indicator on and off. TRUE for on, FALSE for off.
